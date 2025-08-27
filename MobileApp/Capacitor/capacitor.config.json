@@ -1,0 +1,22 @@
+{
+  "appId": "com.velocityfibre.fibrefield",
+  "appName": "FibreField",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "Geolocation": {
+      "requestAlwaysAuthorization": false
+    },
+    "Camera": {
+      "androidUseX": true
+    }
+  },
+  "android": {
+    "buildOptions": {
+      "keystorePath": "release-key.keystore",
+      "keystoreAlias": "key-alias"
+    }
+  }
+}
